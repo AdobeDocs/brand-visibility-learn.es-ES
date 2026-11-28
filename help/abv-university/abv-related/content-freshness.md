@@ -32,7 +32,7 @@ En este vídeo, aprenderá lo siguiente:
 * Cómo lee las señales de fecha de la página, el servidor y el mapa del sitio, e ignora las republicaciones técnicas
 * Cómo revisar una sugerencia e implementarla en el origen en el autor de AEM, independientemente de la publicación
 
->[!VIDEO](https://video.tv.adobe.com/v/3508688/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3508691/?captions=spa&learn=on){transcript=true}
 
 >[!NOTE]
 >Actualmente, Content Freshness se dirige a sitios que no son de comercio electrónico con un blog y menos de 10 000 páginas, y la implementación de la reescritura en el origen requiere un sitio de AEM as a Cloud Service apto.
